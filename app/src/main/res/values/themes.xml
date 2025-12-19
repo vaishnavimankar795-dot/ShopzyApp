@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main App Theme -->
+    <style name="Theme.OmniCart" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Primary Navy Blue -->
+        <item name="colorPrimary">@color/mainColor</item>
+        <item name="colorPrimaryDark">@color/mainColor</item>
+        <item name="colorAccent">@color/mainColor</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/mainColor</item>
+
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.AppStartingTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/mainColor</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_anim</item>
+        <item name="windowSplashScreenAnimationDuration">2000</item>
+        <item name="postSplashScreenTheme">@style/Theme.OmniCart</item>
+    </style>
+
+</resources>
