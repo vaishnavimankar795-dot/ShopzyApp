@@ -1,7 +1,7 @@
 # Shopzy
 <img src="assets/icon.webp" align="left" width="180" hspace="10" vspace="10" />
 
-Omni Cart is an E-Commerce android application that has the most features required in the e-commerce process.
+shopzy is an E-Commerce android application that has the most features required in the e-commerce process.
 
 Available on MediaFire Store and soon also on Google Play.
 
